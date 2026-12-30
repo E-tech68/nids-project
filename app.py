@@ -2,13 +2,14 @@ import joblib
 import numpy as np
 import pandas as pd
 import streamlit as st
-st.write("Machine learning model trained on the CIC-IDS2017 dataset to classify network traffic into BENIGN and Cyber Attacks.")
+
 st.set_page_config(page_title="NIDS - Cyber Attack Detector", layout="wide")
 
 st.title("Network Intrusion Detection System (NIDS)")
+
 st.markdown(
-    "CIC-IDS2017 dataset par trained ML model jo network traffic ko **BENIGN** "
-    "aur **Cyber Attacks** mein classify karta hai."
+    "Machine learning model trained on the CIC-IDS2017 dataset to classify network traffic into **BENIGN** "
+    "and **Cyber Attacks**."
 )
 
 @st.cache_resource
