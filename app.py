@@ -2,7 +2,7 @@ import joblib
 import numpy as np
 import pandas as pd
 import streamlit as st
-
+st.write("Machine learning model trained on the CIC-IDS2017 dataset to classify network traffic into BENIGN and Cyber Attacks.")
 st.set_page_config(page_title="NIDS - Cyber Attack Detector", layout="wide")
 
 st.title("Network Intrusion Detection System (NIDS)")
